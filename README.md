@@ -3,6 +3,10 @@
 Code and saved simulation data for:
 
 > Mohammad Ezaz and Azadeh Vosoughi, "Energy-Efficient RIS-Assisted User-Centric Cell-Free Massive MIMO: A Game-Theoretic Framework," Allerton Conference on Communication, Control, and Computing, 2026.
+>
+> **Published paper:** [Allerton 2026 Conference Proceedings](https://hdl.handle.net/2142/133792)
+
+**Preprint:** [arXiv:2612.05021](https://arxiv.org/abs/2612.05021)
 
 The paper studies pilot assignment, AP-user association, and downlink power allocation in a user-centric cell-free system with and without one fixed-phase RIS. The repository supports two related tasks: regenerating the paper's figures and tables from the saved run data, and executing new simulations with the same recorded settings.
 
@@ -67,9 +71,31 @@ The complete runs can take substantial compute time. Each chunk writes to its ow
 
 The launcher uses the seed and settings recorded with the original six runs. The scenario code runs both no-RIS and single-RIS cases, with 10 users, 35 four-antenna APs, and a 100-element RIS in the single-RIS case. The RIS is placed facing the AP region, 3 m inside the boundary of the 60 m user hotspot, with a 15 m exclusion zone around it for user placement. Its phase is fixed at 45 degrees; the code does not optimize RIS phases.
 
+
 ## Citation
 
-If you use any part of this code or the saved data, including a modified version, please cite the Allerton 2026 paper listed above. Citation details are also provided in `CITATION.cff` for GitHub's citation tool. 
+If you use this code or the accompanying simulation data in your research, please cite our paper:
+
+M. Ezaz and A. Vosoughi, "Energy-Efficient RIS-Assisted User-Centric Cell-Free Massive MIMO: A Game-Theoretic Framework," in Proc. 62nd Allerton Conference on Communication, Control, and Computing, 2026.
+
+Published paper: https://hdl.handle.net/2142/133792
+
+### BibTeX
+
+```bibtex
+@inproceedings{ezaz2026energy,
+  author    = {Ezaz, Mohammad and Vosoughi, Azadeh},
+  title     = {Energy-Efficient {RIS}-Assisted User-Centric Cell-Free Massive {MIMO}: A Game-Theoretic Framework},
+  booktitle = {62nd Allerton Conference on Communication, Control, and Computing},
+  year      = {2026},
+  month     = sep,
+  issn      = {2836-4503},
+  url       = {https://hdl.handle.net/2142/133792}
+}
+```
+
+Citation metadata is also available in `CITATION.cff` through GitHub's citation tool.
+
 
 ## License and acknowledgment
 
